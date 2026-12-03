@@ -6,39 +6,44 @@
   <title>Mixtape untuk Pasha</title>
   <style>
     body {
-      font-family: sans-serif;
+      font-family: system-ui, sans-serif;
       background: #1a1625;
       color: #ffffff;
       padding: 24px;
-      max-width: 420px;
+      max-width: 440px;
       margin: auto;
     }
     .box {
       background: #282238;
       padding: 20px;
-      border-radius: 18px;
+      border-radius: 20px;
     }
-    .lagu {
-      background: #352d4a;
-      padding: 12px;
+    p {
+      color: #dfd9ee;
+      line-height: 1.5;
+    }
+    .player {
+      margin-top: 16px;
+    }
+    iframe {
       border-radius: 12px;
-      margin-top: 12px;
+      width: 100%;
     }
   </style>
 </head>
 <body>
   <div class="box">
     <h1>Untuk Pasha</h1>
-    <p>Tulis pesan atau cerita kamu di sini.</p>
+    <p>Tulis pesan manis atau cerita di balik lagu ini buat Pasha di sini.</p>
 
-    <div class="lagu">
-      <b>1. Judul Lagu Pertama</b><br />
-      <small>Nama Penyanyi</small>
-    </div>
-
-    <div class="lagu">
-      <b>2. Judul Lagu Kedua</b><br />
-      <small>Nama Penyanyi</small>
+    <div class="player">
+      <iframe
+        src="https://open.spotify.com/embed/track/7CmRsh8wYGHVdDdRCYPz0u"
+        height="152"
+        frameBorder="0"
+        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+        loading="lazy">
+      </iframe>
     </div>
   </div>
 </body>
